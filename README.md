@@ -1,36 +1,10 @@
-# Hi, I'm Raphael 👋
+# Raphael Grau
 
-> _Apple-platform engineer with 10 years of experience building iPhone, iPad and tvOS apps used by millions of people._
->
-> _Now focused on open source, agentic coding workflows and independent product ideas._
+Product engineer in Brussels. I spent ten years building iPhone, iPad and Apple TV apps used by millions of people.
 
-## Things I'm Building
+I now work independently. I build my own apps, and the agent tooling I use to build them.
 
-Tools I need for my own work and a way to explore agentic coding workflows in practice.
-
-- **[CodexPill](https://github.com/raphhgg/CodexPill)** · `Public`<br>
-  macOS menu bar app for managing Codex accounts and tracking usage limits
-
-- **Agent control surface** · `In development`<br>
-  Native macOS AI chat app, designed to grow into workflow control, agent orchestration and harness integration
-
-- **Local agent harness** · `In development`<br>
-  Workflow infrastructure for planning, verification, VM-based visual QA, proof receipts and handoffs
-
-## Home Server
-
-- [homelab](https://github.com/raphhgg/homelab) — self-hosted home server Docker Compose stack
-- [homelab-infra](https://github.com/raphhgg/homelab-infra) — infra docs and helper scripts for Proxmox, Zabbix, TrueNAS and homelab things
-- [kometa-config](https://github.com/raphhgg/kometa-config) — Kometa config for collections, metadata and overlays
-
-## Config & Tools
-
-- [dotfiles](https://github.com/raphhgg/dotfiles) — personal dotfiles managed with GNU Stow
-- [llama-config](https://github.com/raphhgg/llama-config) — llama.cpp presets, launch scripts and benchmark tooling for the local LLM setup I run
-
-## Apps I've Worked On
-
-Some of the products I’ve worked on professionally:
+## Apps I shipped at work
 
 <table>
   <thead>
@@ -68,14 +42,14 @@ Some of the products I’ve worked on professionally:
       <td><a href="https://apps.apple.com/be/app/winamp/id1664497725">Winamp</a></td>
       <td>The new Winamp player brings local music, podcasts, radio stations, and fan content into one listening experience.</td>
       <td align="center"><img src="assets/platform-icons/iphone.svg" alt="iPhone" title="iOS" /> <img src="assets/platform-icons/ipad.svg" alt="iPad" title="iPadOS" /></td>
-      <td nowrap>2021-2021</td>
+      <td nowrap>2021</td>
       <td align="center"><a href="https://apps.apple.com/be/app/winamp/id1664497725"><img src="assets/app-icons/winamp.webp" alt="Winamp icon" width="40" /></a></td>
     </tr>
     <tr>
       <td><a href="https://apps.apple.com/be/app/tec/id1438618535">TEC</a></td>
       <td>Wallonia's transit companion for route planning, real-time journeys, and mobile ticketing.</td>
       <td align="center"><img src="assets/platform-icons/iphone.svg" alt="iPhone" title="iOS" /> <img src="assets/platform-icons/ipad.svg" alt="iPad" title="iPadOS" /></td>
-      <td nowrap>2021-2021</td>
+      <td nowrap>2021</td>
       <td align="center"><a href="https://apps.apple.com/be/app/tec/id1438618535"><img src="assets/app-icons/tec.webp" alt="TEC icon" width="40" /></a></td>
     </tr>
     <tr>
@@ -94,6 +68,17 @@ Some of the products I’ve worked on professionally:
     </tr>
   </tbody>
 </table>
+
+## Home Server
+
+- [homelab](https://github.com/raphhgg/homelab) — self-hosted home server Docker Compose stack
+- [homelab-infra](https://github.com/raphhgg/homelab-infra) — infra docs and helper scripts for Proxmox, Zabbix, TrueNAS and homelab things
+- [kometa-config](https://github.com/raphhgg/kometa-config) — Kometa config for collections, metadata and overlays
+
+## Config & Tools
+
+- [dotfiles](https://github.com/raphhgg/dotfiles) — personal dotfiles managed with GNU Stow
+- [llama-config](https://github.com/raphhgg/llama-config) — llama.cpp presets, launch scripts and benchmark tooling for the local LLM setup I run
 
 ## Connect
 
